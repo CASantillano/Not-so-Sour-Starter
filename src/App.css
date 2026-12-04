@@ -1,0 +1,10 @@
+body {
+  background-color: rgb(235, 244, 244);
+}
+
+.title {
+  color:darkslategray;
+  font-weight: bolder;
+  justify-self: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
