@@ -10,6 +10,7 @@ function App() {
         <hr className='line'></hr>
       </div>
       <div className='layout'>
+        <div className='left'></div>
         <div className='chat-container'></div>
       </div>
     </>
