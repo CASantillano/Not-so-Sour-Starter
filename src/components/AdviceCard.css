@@ -2,8 +2,8 @@
 .advice-card {
     display: flex;
     align-items: center;
-    width: 30vw;
-    gap: 14px;
+    width: 37.5vw;
+    gap: 5px;
     padding: 12px;
     background-color: #fffdf9;
     border: 1px solid darkslategray;
@@ -11,8 +11,8 @@
 }
 
 .advice-image {
-    width: 300px;
-    height: 300px;
+    width: 350px;
+    height: 350px;
     object-fit: cover;
     border-radius: 9px;
     flex-shrink: 0;

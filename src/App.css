@@ -2,6 +2,13 @@ body {
   background-color: rgb(235, 244, 244);
 }
 
+h2 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  color: darkslategray;
+  font-size: 28px;
+}
+
 .title {
   color:darkslategray;
   font-weight: bolder;
@@ -24,10 +31,14 @@ body {
   justify-content: center;
   align-items: center;
   padding: 20px;
-  gap: 50px;
+  gap: 30px;
 }
 
 .chat-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
   width: 35vw;
   height: 85vh;
   background-color: #fffdf9;
@@ -36,4 +47,46 @@ body {
   border-radius: 12px;
   margin-right: 20px;
   margin-top: 20px;
+}
+
+.chat-input {
+  background-color: transparent;
+  border: none;
+  width: 95%;
+  color: darkslategray;
+  font-size: 14px;
+  outline: none;
+  resize: none;
+  font-family: sans-serif;
+}
+
+.chat-input::placeholder {
+  color: #888888;
+}
+
+.chatbot-input-container {
+  background-color:  rgb(235, 244, 244);
+  border: 1px solid darkslategray;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 85%;
+  margin: 20px;
+}
+
+.send-btn {
+  align-self: flex-end;
+  background-color: rgb(123, 171, 171);
+  color: #fffdf9;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: #d00000;
 }
