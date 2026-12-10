@@ -41,11 +41,77 @@ h2 {
   width: 35vw;
   height: 85vh;
   background-color: #fffdf9;
-  gap: 50px;
+  gap: 10px;
   border: 1px solid darkslategray;
   border-radius: 12px;
   margin-right: 20px;
   margin-top: 20px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  width: 92%;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(47, 79, 79, 0.25);
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.profile-field label {
+  font-size: 16px;
+  font-weight: 600;
+  color: darkslategray;
+}
+
+.profile-field select {
+  background-color: rgb(235, 244, 244);
+  color: darkslategray;
+  border: 1px solid darkslategray;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 12px;
+  outline: none;
+}
+
+.chat-messages {
+  flex: 1;
+  width: 95%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 4px;
+}
+
+.chat-bubble {
+  max-width: 80%;
+  padding: 8px 14px;
+  margin: 6px 0;
+  border-radius: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.user-bubble {
+  align-self: flex-end;
+  background-color: darkslategray;
+  color: #fffdf9;
+  border-bottom-right-radius: 4px;
+}
+
+.ai-bubble {
+  align-self: flex-start;
+  background-color: rgb(235, 244, 244);
+  color: darkslategray;
+  border: 1px solid rgba(47, 79, 79, 0.3);
+  border-bottom-left-radius: 4px;
 }
 
 .chat-input {
@@ -87,5 +153,5 @@ h2 {
 }
 
 .send-btn:hover {
-  background-color: #d00000;
+  background-color: rgb(109, 202, 202);
 }
