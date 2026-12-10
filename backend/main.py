@@ -112,7 +112,7 @@ def chat(request: ChatRequest):
             config=types.GenerateContentConfig(
                 system_instruction=full_instructions,
                 temperature=0.5,
-                max_output_tokens=1000
+                max_output_tokens=600
             )
         )
 
