@@ -6,7 +6,7 @@ const advice = [
   {
     image: '/images/hoochSS.jpg',
     title: 'Hooch',
-    description: 'Brown or gray liquid on top means your starter is very hungry and needs to be fed.'
+    description: 'Brown or gray liquid on top means your starter is very hungry and needs to be fed. Can either stir in the liquid or pour it out.'
   },
   {
     image: '/images/healthySS.jpg',
@@ -40,7 +40,7 @@ function App() {
       <div className='layout'>
         <div className='left'>
           <div className='left-row'>
-           <AdviceCard image={'/images/hoochSS.jpg'} title={'Hooch'} description={'Brown or gray liquid on top means your starter is very hungry and needs to be fed.'}></AdviceCard>
+           <AdviceCard image={'/images/hoochSS.jpg'} title={'Hooch'} description={'Brown or gray liquid on top means your starter is very hungry and needs to be fed. Can either stir in the liquid or pour it out.'}></AdviceCard>
            <AdviceCard image={'/images/healthySS.jpg'} title={'Healthy Bubbles'} description={'Webbed air pockets and doubling in size is good active starter.'}></AdviceCard>
           </div>
           <div className='left-row'>
