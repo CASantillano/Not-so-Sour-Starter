@@ -7,6 +7,7 @@ from dotenv import load_dotenv
 from pydantic import BaseModel
 
 from profile import StarterProfile, PROFILE_OPTIONS
+from rag import load_knowledge_base, create_document_embeddings, retrieve_relevant_entries
 
 load_dotenv()
 
@@ -14,6 +15,10 @@ load_dotenv()
 API_KEY = os.getenv("GEMINI_API_KEY")
 client = genai.Client(api_key=API_KEY)
 MODEL = "gemini-3.5-flash-lite"
+
+# load knowledge base & handle embeddings on startup
+knowledge_base = load_knowledge_base()
+document_embeddings = create_document_embeddings(client, knowledge_base)
 
 app = FastAPI()
 
@@ -74,6 +79,20 @@ def chat(request: ChatRequest):
         else:
             profile_context = "The user has not provided a starter profile yet"
 
+        # retrieve relevent embedded vectors from knowledge base
+        matches = retrieve_relevant_entries(client, request.message, knowledge_base, document_embeddings, top_k=2)
+
+        # print in terminal, debug check if rag is working
+        print("\n rag matches")
+        for m in matches:
+            print(f"Score: {m['score']:.3f} | ID: {m['entry']['id']}")
+
+        if matches:
+            kb_entries = [match["entry"]["content"] for match in matches]
+            rag_context = "RELEVANT KNOWLEDGE:\n" + "\n".join(kb_entries)
+        else:
+            rag_context = "RELEVANT KNOWLEDGE:\n No matching entries found"
+
         # convert conversation history into gemini's expected format
         conversation = []
         for message in request.history:
@@ -85,11 +104,13 @@ def chat(request: ChatRequest):
         conversation.append({"role": "user", "parts": [{"text": request.message}]})
 
         # generate response
+        full_instructions = (SYSTEM_INSTRUCTION + "\n\n" + profile_context + "\n\n" + rag_context)
+        
         response = client.models.generate_content(
             model=MODEL,
             contents=conversation,
             config=types.GenerateContentConfig(
-                system_instruction=(SYSTEM_INSTRUCTION + "\n\n" + profile_context),
+                system_instruction=full_instructions,
                 temperature=0.5,
                 max_output_tokens=1000
             )

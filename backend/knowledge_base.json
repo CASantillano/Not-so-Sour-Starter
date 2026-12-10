@@ -1,0 +1,52 @@
+[
+  {
+    "id": "false_rise_new_starter",
+    "topic": "Day 2-4 big rise followed by sudden inactivity (False Rise)",
+    "content": "Symptoms: A brand-new starter (2 to 4 days old) doubles or triples rapidly, then suddenly goes completely flat and stops rising on the following days. Cause: Early non-yeast bacteria create a burst of gas before dying off as acidity rises, while wild yeast is still establishing. Action: Do not panic or throw it away. Continue discarding and feeding, and store in a room tempertature environment. True yeast activity typically takes 7 to 14 days to stabilize."
+  },
+  {
+    "id": "sluggish_or_not_rising",
+    "topic": "Starter not rising or doubling slowly",
+    "content": "Symptoms: Starter shows small bubbles on the surface or sides but fails to double in volume within 8 hours after feeding. Cause: Usually caused by a cool room (below 70°F), a young starter (under 2 weeks old), or low-nutrient bleached/white flour. Action: Move the jar to a warmer spot (75-80°F such as an oven with the light on), feed with warm water, and do not use bleached flour. Can include whole wheat or rye flour to boost yeast activity."
+  },
+  {
+    "id": "hooch_hungry_starter",
+    "topic": "Dark gray or brown liquid on top (Hooch)",
+    "content": "Symptoms: A layer of dark gray or any shade of brown liquid sitting on top of the starter, often accompanied by a strong alcohol or boozy smell. Cause: Hooch is alcohol produced when the starter has consumed all available flour and is starving. Action: Safe to keep as long as there is no fuzzy mold or pink/orange streaks. Either pour off the liquid or stir it back in for a stronger sour flavor, then feed a 1:2:2 or 1:3:3 ratio."
+  },
+  {
+    "id": "water_separation",
+    "topic": "Clear water separation at the top or middle shortly after feeding",
+    "content": "Symptoms: Clear watery liquid pooling on top or in a band through the middle, soon after feeding, with very few bubbles. Cause: Too much water in the feeding ratio or low-protein flour unable to hold the liquid (common when measuring by volume cups instead of weight). Unlike hooch, this happens right after feeding rather than when hungry. Action: Stir well and slightly reduce water at the next feeding (ex: 50g starter, 50g flour, 40-45g water) until the texture resembles thick pancake batter."
+  },
+  {
+    "id": "acetone_acidic_smell",
+    "topic": "Strong acetone, nail polish remover, alcohol, or vinegar smell with foamy bubbles",
+    "content": "Symptoms: Strong chemical smell like nail polish remover, alcohol, or vinegar, runny/liquidy texture, and tiny foamy bubbles on top instead of webbed air pockets. Cause: Acetic acid bacteria have overpowered the yeast, breaking down gluten structure so the starter cannot trap gas. Action: Perform a peak-to-peak high-ratio reset: keep only 10g of starter, discard the rest, and feed 50g flour and 50g water (1:5:5 ratio) at room temperature to dilute the acid."
+  },
+  {
+    "id": "mold_contamination_safety",
+    "topic": "Fuzzy mold or pink, orange, or green discoloration (Unsafe)",
+    "content": "Symptoms: Fuzzy white, green, black, or blue spots, or any pink, orange, or red streaks on the starter or jar walls. Cause: Contamination from harmful mold or bacteria such as Serratia marcescens. Action: FOOD SAFETY WARNING—discard the entire starter immediately and sanitize the jar and utensils with hot soapy water or bleach. Never try to salvage or bake with starter in this condition."
+  },
+  {
+    "id": "dry_crust_on_top",
+    "topic": "Hard or dry crust forming on top of the starter",
+    "content": "Symptoms: A dry, hard layer or crust across the surface of the starter. Cause: Too much airflow from using an improper lid(ex: a paper towel not securely sealed down), or being fed enough water. Action: Peel off and discard the dried crust, feed the healthy starter underneath, and switch to a solid lid placed loosely on top so gas can escape without drying out the surface or increase amount of water provided during feedings such that it is the consistency of pancake batter."
+  },
+  {
+    "id": "feeding_ratios_guide",
+    "topic": "Choosing feeding ratios (1:1:1 vs 1:2:2 vs 1:5:5)",
+    "content": "Symptoms: Starter peaks and collapses too quickly between feedings, or user needs to adjust feeding schedule. Cause: Feeding ratio (starter : flour : water by weight) controls fermentation speed. Action: Use 1:1:1 (ex: 30g starter, 30g flour, 30g water) for building a new starter or quick 4-6 hour rise, will likely need to feed twice a day with this ratio; 1:2:2 for standard daily counter maintenance; and 1:5:5 or 1:10:10 overnight in warm weather (above 75°F), to grow starter for baking or to fix an overly acidic starter."
+  },
+  {
+    "id": "fridge_revival",
+    "topic": "Waking up a refrigerated starter before baking",
+    "content": "Symptoms: Starter has been stored in the fridge and looks sluggish, flat, or has a layer of dark hooch. Cause: Cold temperatures put wild yeast and bacteria into dormancy. Action: Remove from the fridge, pour off or stir in any hooch, discard down to 30g, and feed 1:2:2 with unbleached flour and room-temperature water. Give it 1 to 2 warm room-temperature feedings until it doubles reliably before using to bake with."
+  },
+  {
+    "id": "readiness_to_bake",
+    "topic": "How to tell if a starter is ready to bake bread",
+    "content": "Symptoms: User wants to know if their starter is strong enough for baking. Cause: Dough needs vigorous yeast activity at peak fermentation to rise properly. Action: A starter is ready when it consistently doubles or triples in volume within 4 to 8 hours of a 1:1:1 or 1:2:2 feeding, has a domed top with webbed bubbles throughout, and smells pleasantly tangy or sweet. Use it right at peak before the dome collapses."
+  }
+]

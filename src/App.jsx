@@ -14,7 +14,6 @@ function App() {
   });
 
   const [profileOptions, setProfileOptions] = useState({});
-  const [profileError, setProfileError] = useState('');
   const [input, setInput] = useState('');
   const [isSending, setIsSending] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
@@ -37,7 +36,6 @@ function App() {
         setProfileOptions(data);
       } catch (error) {
         console.error(error);
-        setProfileError('couldnt load starter profile questions');
       }
     }
     getProfileOptions();

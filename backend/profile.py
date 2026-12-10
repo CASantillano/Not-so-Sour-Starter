@@ -64,10 +64,10 @@ PROFILE_OPTIONS: dict[str, dict[str, Any]] = {
     "room_temperature": {
         "label": "How warm is the room?",
         "options": [
-            {"value": "cool", "label": "Cool (below 68°F / 20°C)"},
-            {"value": "moderate", "label": "Moderate (68-74°F / 20-23°C)"},
-            {"value": "warm", "label": "Warm (75-80°F / 24-27°C)"},
-            {"value": "hot", "label": "Hot (above 80°F / 27°C)"},
+            {"value": "cool", "label": "Cool (below 68°F)"},
+            {"value": "moderate", "label": "Moderate (68-74°F)"},
+            {"value": "warm", "label": "Warm (75-80°F)"},
+            {"value": "hot", "label": "Hot (above 80°F)"},
             {"value": "unsure", "label": "Not sure"},
         ],
     },
