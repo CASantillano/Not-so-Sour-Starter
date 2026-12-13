@@ -7,7 +7,7 @@ Frontend: React, Vite, JavaScript, HTML5, CSS3
 Backend : Python, FastAPI, NumPy, Google GenAI SDK (`google-genai`), `python-dotenv`
 
 ## Project Structure
-text
+```text
 Not-so-Sour-Starter/
 ├── backend/          # FastAPI server, RAG pipeline, and GenAI integration
 ├── public/images/    # Static image assets
@@ -15,7 +15,6 @@ Not-so-Sour-Starter/
 ├── index.html        # Entry HTML file
 ├── package.json      # Frontend dependencies and scripts
 └── vite.config.js    # Vite configuration
-
 
 ### Prereqs to run:
 * have python installed
